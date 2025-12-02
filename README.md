@@ -58,12 +58,7 @@ Prerequisites
 	Python 3.8 or higher
 	Git (for cloning repository)
 
-Step 1: Clone the Repository
-bash
-git clone https://github.com/yourusername/crypto-coin-analysis.git
-cd crypto-coin-analysis
-
-Step 2: Create Virtual Environment (Optional but Recommended)
+Step 1: Create Virtual Environment (Optional but Recommended)
 bash
 Windows
 python -m venv venv 
@@ -73,7 +68,7 @@ Mac/Linux
 python3 -m venv venv
 source venv/bin/activate
 
-Step 3: Install Dependencies
+Step 2: Install Dependencies
 bash
 pip install -r requirements.txt
 
@@ -81,7 +76,7 @@ If `requirements.txt` doesn't exist, install manually:
 bash
 pip install pandas numpy matplotlib seaborn plotly jupyter sqlite3 scikit-learn
 
-Step 4: Prepare Data
+Step 3: Prepare Data
 1. Place your CSV files in the `data_raw/` directory
 2. Ensure files follow naming pattern: `coin_[Name].csv`
 
